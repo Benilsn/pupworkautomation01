@@ -1,0 +1,6 @@
+dev\prj\pages\JobSearchPage.class
+dev\prj\runner\Runner.class
+dev\prj\components\JobCard.class
+dev\prj\actions\JobSearchActions.class
+dev\prj\domain\Job.class
+dev\prj\pages\UpworkPage.class
